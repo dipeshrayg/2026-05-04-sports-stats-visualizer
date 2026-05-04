@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/chart.js https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js; style-src 'self';">
+    <title>Sports Stats Visualizer</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+    <script src="data.js" defer></script>
+    <script src="visualization.js" defer></script>
+    <script src="controls.js" defer></script>
+    <script src="security.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Sports Stats Visualizer</h1>
+    </header>
+
+    <main>
+        <section id="controls">
+            <label for="sport-selector">Choose a sport:</label>
+            <select id="sport-selector">
+                <option value="soccer">Soccer</option>
+                <option value="basketball">Basketball</option>
+                <option value="baseball">Baseball</option>
+                <option value="tennis">Tennis</option>
+            </select>
+            <button id="refresh-stats">Refresh Stats</button>
+        </section>
+
+        <section id="visualization">
+            <canvas id="stats-canvas" width="800" height="400"></canvas>
+        </section>
+
+        <section id="detailed-stats">
+            <h2>Detailed Statistics</h2>
+            <textarea id="stats-display" readonly></textarea>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Sports Stats Visualizer</p>
+    </footer>
+</body>
+</html>
